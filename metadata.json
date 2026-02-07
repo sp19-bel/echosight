@@ -1,0 +1,8 @@
+{
+  "name": "EchoSight",
+  "description": "A visual assistant for the visually impaired using Gemini to describe surroundings and identify hazards.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
